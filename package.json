@@ -1,0 +1,24 @@
+{
+    "name": "pun",
+    "description": "",
+    "version": "0.0.0",
+    "private": true,
+    "scripts": {
+        "build": "webpack",
+        "dev": "webpack --watch",
+        "deploy": "vercel --prod"
+    },
+    "devDependencies": {
+        "ts-loader": "^9.5.7",
+        "typescript": "^6.0.2",
+        "webpack": "^5.106.1",
+        "webpack-cli": "^7.0.2"
+    },
+    "keywords": [],
+    "author": "k-tten <cursors.owo.uwu@gmail.com>",
+    "license": "MIT",
+    "main": "webpack.config.js",
+    "dependencies": {
+        "phonemize": "^1.1.0"
+    }
+}
